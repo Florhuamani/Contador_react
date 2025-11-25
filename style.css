@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffe5ec, #d8eafd);
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+h1 {
+    color: #444;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.count {
+    font-size: 48px;
+    font-weight: bold;
+    color: #7c5a66;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-sumar {
+    background-color: #d0e2ec;
+}
+
+.btn-restar {
+    background-color: #f5d6d8;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
